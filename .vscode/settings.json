@@ -1,0 +1,20 @@
+{
+    "testMate.cpp.test.executables": "{build,Build,BUILD,out,Out,OUT}/**/*{test,Test,TEST,tests,Tests,TESTS}*",
+    "testMate.cpp.log.logpanel": true,
+    "testMate.cpp.discovery.loadOnStartup": true,
+    "testMate.cpp.discovery.gracePeriodForMissing": 10,
+    "testMate.cpp.test.parallelExecutionLimit": 2,
+    "testMate.cpp.debug.configTemplate": {
+        "type": "cppdbg",
+        "MIMode": "lldb",
+        "program": "${exec}",
+        "args": "${argsArray}",
+        "cwd": "${cwd}",
+        "environment": "${envObjArray}",
+        "externalConsole": false,
+        "stopAtEntry": false
+    },
+    "cmake.configureOnOpen": true,
+    "cmake.buildBeforeRun": true,
+    "cmake.testBeforeDebug": false
+}

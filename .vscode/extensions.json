@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "ms-vscode.test-adapter-converter",
+        "matepek.vscode-catch2-test-adapter", 
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "vadimcn.vscode-lldb",
+        "twxs.cmake"
+    ]
+}
+
+
+

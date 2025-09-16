@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/cmake_install.cmake",
+		"/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/extern/googletest/cmake_install.cmake",
+		"/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/extern/googletest/googlemock/cmake_install.cmake",
+		"/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/extern/googletest/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,5 @@
+if(EXISTS "/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/my_tests[1]_tests.cmake")
+  include("/Users/uverma/Library/CloudStorage/OneDrive-DataAxle/Documents/Unit_Testing_Tut/build/my_tests[1]_tests.cmake")
+else()
+  add_test(my_tests_NOT_BUILT my_tests_NOT_BUILT)
+endif()
